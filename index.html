@@ -2,148 +2,6 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8d9eb"><title>LOVE.exe ♡</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-/* ===== OBSESSION ARCHIVE / VISUAL UPDATE ===== */
-
-@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
-
-:root {
-  --ink: #f2e9eb;
-  --muted: #a99a9d;
-  --red: #e31336;
-  --line: #52202b;
-}
-
-body {
-  font-family: 'Space Grotesk', sans-serif;
-  background:
-    linear-gradient(90deg, transparent 49.9%, #e3133608 50%, transparent 50.1%),
-    radial-gradient(ellipse at 50% 0%, #420817 0, transparent 38rem),
-    #090809;
-}
-
-h1, h2, h3, .brand {
-  font-family: 'Archivo Black', sans-serif;
-  text-transform: uppercase;
-}
-
-h1 {
-  letter-spacing: -.065em;
-  text-shadow: 2px 0 #e31336, -2px 0 #5c1427;
-  animation: titleGlitch 5s infinite;
-}
-
-h1 span {
-  color: #ed2445;
-  text-shadow: 3px 0 #fff2f4, -3px 0 #780d26;
-}
-
-.eyebrow, .status, .pill, .role, .top {
-  font-family: 'IBM Plex Mono', monospace;
-}
-
-.top {
-  background: #17080d;
-  border-bottom: 1px solid #e31336;
-  color: #ff526d;
-}
-
-.panel, .card, .profile {
-  position: relative;
-  border-radius: 1px;
-  background: linear-gradient(145deg, #191215, #100d0f);
-  box-shadow: 5px 5px 0 #000, 0 0 18px #e3133609;
-}
-
-.panel::before, .card::before, .profile::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 22px;
-  height: 2px;
-  background: #e31336;
-}
-
-.heroSide {
-  overflow: hidden;
-}
-
-.heroSide::after {
-  content: "";
-  position: absolute;
-  right: 13%;
-  top: 22%;
-  width: 12px;
-  height: 125px;
-  opacity: .17;
-  background: linear-gradient(#eee 0 12%, #aeb0b5 12% 17%, #e31336 17% 23%, #eee 23% 100%);
-  clip-path: polygon(50% 0, 100% 18%, 62% 18%, 62% 82%, 100% 100%, 0 100%, 38% 82%, 38% 18%, 0 18%);
-  transform: rotate(35deg);
-  pointer-events: none;
-}
-
-button, .btn {
-  font-family: 'IBM Plex Mono', monospace;
-  text-transform: uppercase;
-  letter-spacing: .035em;
-  border-radius: 1px;
-}
-
-button:hover, .btn:hover {
-  transform: translate(-1px, -1px);
-  text-shadow: 1px 0 #fff, -1px 0 #ff8296;
-}
-
-.nav a {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: .76rem;
-}
-
-.nav a:hover {
-  text-shadow: 1px 0 white, -1px 0 #ff3154;
-}
-
-.result, .formbox, .notice {
-  border-radius: 1px;
-}
-
-.result {
-  font-family: 'IBM Plex Mono', monospace;
-  font-size: .85rem;
-}
-
-input, select, textarea {
-  font-family: 'Space Grotesk', sans-serif;
-  border-radius: 1px;
-}
-
-.auth-box {
-  border-radius: 1px;
-  box-shadow: 6px 6px 0 #000, 0 0 35px #b0002040;
-}
-
-@keyframes titleGlitch {
-  0%, 94%, 100% {
-    transform: translateX(0);
-  }
-  95% {
-    transform: translateX(2px);
-  }
-  96% {
-    transform: translateX(-2px);
-  }
-  97% {
-    transform: translateX(1px);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: .01ms !important;
-    animation-iteration-count: 1 !important;
-    scroll-behavior: auto !important;
-  }
-}
 <style>
   
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Archivo+Black&display=swap');
@@ -673,6 +531,149 @@ footer{
   .full{grid-column:auto}
   .hero{padding-top:14px}
   .heroSide{min-height:190px}
+}
+
+/* ===== OBSESSION ARCHIVE / VISUAL UPDATE ===== */
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --ink: #f2e9eb;
+  --muted: #a99a9d;
+  --red: #e31336;
+  --line: #52202b;
+}
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background:
+    linear-gradient(90deg, transparent 49.9%, #e3133608 50%, transparent 50.1%),
+    radial-gradient(ellipse at 50% 0%, #420817 0, transparent 38rem),
+    #090809;
+}
+
+h1, h2, h3, .brand {
+  font-family: 'Archivo Black', sans-serif;
+  text-transform: uppercase;
+}
+
+h1 {
+  letter-spacing: -.065em;
+  text-shadow: 2px 0 #e31336, -2px 0 #5c1427;
+  animation: titleGlitch 5s infinite;
+}
+
+h1 span {
+  color: #ed2445;
+  text-shadow: 3px 0 #fff2f4, -3px 0 #780d26;
+}
+
+.eyebrow, .status, .pill, .role, .top {
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.top {
+  background: #17080d;
+  border-bottom: 1px solid #e31336;
+  color: #ff526d;
+}
+
+.panel, .card, .profile {
+  position: relative;
+  border-radius: 1px;
+  background: linear-gradient(145deg, #191215, #100d0f);
+  box-shadow: 5px 5px 0 #000, 0 0 18px #e3133609;
+}
+
+.panel::before, .card::before, .profile::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 22px;
+  height: 2px;
+  background: #e31336;
+}
+
+.heroSide {
+  overflow: hidden;
+}
+
+.heroSide::after {
+  content: "";
+  position: absolute;
+  right: 13%;
+  top: 22%;
+  width: 12px;
+  height: 125px;
+  opacity: .17;
+  background: linear-gradient(#eee 0 12%, #aeb0b5 12% 17%, #e31336 17% 23%, #eee 23% 100%);
+  clip-path: polygon(50% 0, 100% 18%, 62% 18%, 62% 82%, 100% 100%, 0 100%, 38% 82%, 38% 18%, 0 18%);
+  transform: rotate(35deg);
+  pointer-events: none;
+}
+
+button, .btn {
+  font-family: 'IBM Plex Mono', monospace;
+  text-transform: uppercase;
+  letter-spacing: .035em;
+  border-radius: 1px;
+}
+
+button:hover, .btn:hover {
+  transform: translate(-1px, -1px);
+  text-shadow: 1px 0 #fff, -1px 0 #ff8296;
+}
+
+.nav a {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: .76rem;
+}
+
+.nav a:hover {
+  text-shadow: 1px 0 white, -1px 0 #ff3154;
+}
+
+.result, .formbox, .notice {
+  border-radius: 1px;
+}
+
+.result {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: .85rem;
+}
+
+input, select, textarea {
+  font-family: 'Space Grotesk', sans-serif;
+  border-radius: 1px;
+}
+
+.auth-box {
+  border-radius: 1px;
+  box-shadow: 6px 6px 0 #000, 0 0 35px #b0002040;
+}
+
+@keyframes titleGlitch {
+  0%, 94%, 100% {
+    transform: translateX(0);
+  }
+  95% {
+    transform: translateX(2px);
+  }
+  96% {
+    transform: translateX(-2px);
+  }
+  97% {
+    transform: translateX(1px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 </style>
