@@ -1,16 +1,21 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8d9eb"><title>LOVE.exe ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <style>
+  
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=Archivo+Black&display=swap');
+
 :root{
-  --ink:#f3e9e9;
-  --muted:#a99a9d;
-  --pink:#b00020;
-  --lav:#310b16;
-  --blue:#211a1d;
-  --line:#52202b;
+  --ink:#f0e8e8;
+  --muted:#a99b9e;
+  --pink:#bd102e;
+  --lav:#260d14;
+  --blue:#171114;
+  --line:#54202b;
   --white:#100d0f;
   --red:#e31336;
-  --black:#090809;
+  --black:#080709;
 }
 
 *{box-sizing:border-box}
@@ -20,32 +25,48 @@ html{scroll-behavior:smooth}
 body{
   margin:0;
   color:var(--ink);
-  font-family:Arial,Helvetica,sans-serif;
-  line-height:1.55;
+  font-family:'Space Grotesk',sans-serif;
+  line-height:1.6;
   background:
-    radial-gradient(circle at 15% 5%,#420817 0,transparent 28rem),
-    radial-gradient(circle at 95% 45%,#280b14 0,transparent 25rem),
+    radial-gradient(ellipse at 15% 5%,#4a0718 0,transparent 30rem),
+    radial-gradient(ellipse at 95% 55%,#280914 0,transparent 28rem),
+    repeating-linear-gradient(0deg,transparent 0 3px,#ffffff04 4px),
     var(--black);
+}
+
+body:after{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:100;
+  opacity:.12;
+  background:repeating-linear-gradient(
+    transparent 0 3px,
+    #000 4px
+  );
 }
 
 a{color:inherit;text-decoration:none}
 
 button,.btn{
-  font:inherit;
-  font-weight:800;
+  font:600 .9rem 'Space Grotesk',sans-serif;
   color:#fff;
   background:#a80020;
   border:1px solid #ed2445;
-  border-radius:3px;
+  border-radius:2px;
   padding:11px 15px;
   box-shadow:4px 4px 0 #430817;
   cursor:pointer;
   transition:.2s;
+  text-transform:uppercase;
+  letter-spacing:.04em;
 }
 
 button:hover,.btn:hover{
   background:#e31336;
-  box-shadow:0 0 18px #e3133660;
+  box-shadow:0 0 18px #e3133670;
+  transform:translate(-1px,-1px);
 }
 
 button:active{
@@ -59,14 +80,16 @@ button:active{
 }
 
 .top{
-  background:#b00020;
+  background:#a90024;
   color:white;
   text-align:center;
-  padding:9px;
-  font-size:.75rem;
-  letter-spacing:.2em;
-  font-weight:900;
+  padding:10px;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:.72rem;
+  letter-spacing:.16em;
+  font-weight:700;
   border-bottom:2px solid #ed2445;
+  text-transform:uppercase;
 }
 
 .hero{
@@ -77,17 +100,30 @@ button:active{
 }
 
 .panel,.card,.profile{
-  background:#151113;
+  position:relative;
+  background:linear-gradient(145deg,#191316,#100d0f 75%);
   border:1px solid var(--line);
-  border-radius:4px;
+  border-radius:2px;
   padding:clamp(17px,3vw,27px);
-  box-shadow:7px 7px 0 #000;
+  box-shadow:6px 6px 0 #000;
+}
+
+.panel:before,.card:before,.profile:before{
+  content:"";
+  position:absolute;
+  top:-1px;
+  left:12px;
+  width:35px;
+  height:2px;
+  background:#ed2445;
 }
 
 .brand{
-  font-weight:950;
-  letter-spacing:.15em;
+  font-family:'IBM Plex Mono',monospace;
+  font-weight:700;
+  letter-spacing:.12em;
   color:#ed2445;
+  text-transform:uppercase;
 }
 
 .logo{
@@ -98,22 +134,32 @@ button:active{
   border:1px solid #ed2445;
   background:#310b16;
   color:#ff2448;
+  font-family:'IBM Plex Mono',monospace;
   font-size:1.3rem;
   margin-right:7px;
 }
 
 h1{
+  font-family:'Archivo Black',sans-serif;
   font-size:clamp(3rem,9vw,6rem);
-  line-height:.88;
-  letter-spacing:-.08em;
+  line-height:.91;
+  letter-spacing:-.065em;
   margin:25px 0 15px;
   text-transform:uppercase;
-  font-weight:950;
+  text-shadow:3px 3px 0 #390916;
 }
 
 h1 span{
   color:#ed2445;
   text-shadow:3px 3px 0 #510817;
+  animation:glitch 4s infinite;
+}
+
+@keyframes glitch{
+  0%,90%,100%{transform:translateX(0);text-shadow:3px 3px 0 #510817}
+  92%{transform:translateX(2px);text-shadow:-3px 0 #fff,3px 2px #e31336}
+  94%{transform:translateX(-2px);text-shadow:3px 0 #fff,-3px 2px #e31336}
+  96%{transform:translateX(0)}
 }
 
 .muted{color:var(--muted)}
@@ -126,12 +172,13 @@ h1 span{
 }
 
 .pill{
-  font-size:.75rem;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:.7rem;
   padding:5px 10px;
   border:1px solid #792034;
   background:#250d14;
   color:#f1aab6;
-  border-radius:2px;
+  border-radius:1px;
   text-transform:uppercase;
   letter-spacing:.08em;
 }
@@ -151,12 +198,14 @@ h1 span{
   color:#ff526d;
   border:1px solid #9b1732;
   padding:6px 11px;
-  font-size:.75rem;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:.7rem;
   letter-spacing:.1em;
   width:max-content;
 }
 
 .heroSide h2{
+  font-family:'Archivo Black',sans-serif;
   font-size:2rem;
   line-height:1.1;
   color:#fff;
@@ -183,8 +232,9 @@ nav{
   white-space:nowrap;
   padding:8px 11px;
   color:#d7c6ca;
-  font-weight:800;
-  font-size:.84rem;
+  font-family:'IBM Plex Mono',monospace;
+  font-weight:600;
+  font-size:.76rem;
   text-transform:uppercase;
   letter-spacing:.04em;
 }
@@ -202,15 +252,17 @@ section{
 .head{margin-bottom:15px}
 
 .eyebrow{
-  font-size:.72rem;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:.7rem;
   letter-spacing:.2em;
   text-transform:uppercase;
   color:#ed2445;
-  font-weight:950;
+  font-weight:700;
 }
 
 h2{
   margin:4px 0;
+  font-family:'Archivo Black',sans-serif;
   font-size:clamp(1.6rem,4vw,2.3rem);
   letter-spacing:-.04em;
   text-transform:uppercase;
@@ -219,6 +271,8 @@ h2{
 h3{
   margin:0 0 5px;
   color:#fff;
+  font-family:'Space Grotesk',sans-serif;
+  font-weight:700;
 }
 
 .grid{
@@ -229,10 +283,7 @@ h3{
 
 .card{padding:19px}
 
-.icon{
-  font-size:1.6rem;
-  filter:grayscale(.4);
-}
+.icon{display:none}
 
 .card p,.profile p{
   font-size:.92rem;
@@ -251,6 +302,8 @@ h3{
   background:#220b12;
   color:#f1c6ce;
   min-height:52px;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:.85rem;
 }
 
 .toolbar{
@@ -261,7 +314,7 @@ h3{
 }
 
 .small{
-  font-size:.84rem;
+  font-size:.78rem;
   padding:8px 10px;
 }
 
@@ -284,8 +337,9 @@ h3{
   background:#350b17;
   border:1px solid #a51b37;
   color:#ff4967;
-  border-radius:4px;
-  font-size:1.6rem;
+  border-radius:2px;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:1.2rem;
   margin-bottom:9px;
 }
 
@@ -295,8 +349,9 @@ h3{
   color:#ff9aaa;
   border:1px solid #85243a;
   padding:3px 8px;
-  font-size:.76rem;
-  border-radius:2px;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:.72rem;
+  border-radius:1px;
 }
 
 .formbox{
@@ -319,8 +374,9 @@ h3{
 }
 
 .field label{
-  font-size:.82rem;
-  font-weight:750;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:.78rem;
+  font-weight:600;
   color:#ed9baa;
 }
 
@@ -331,7 +387,7 @@ input,select,textarea{
   padding:11px;
   background:#0c090b;
   color:#f5e9ec;
-  border-radius:3px;
+  border-radius:2px;
 }
 
 input:focus,select:focus,textarea:focus{
@@ -357,7 +413,8 @@ footer{
   text-align:center;
   padding:30px 0 42px;
   color:#9c858c;
-  font-size:.84rem;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:.76rem;
   border-top:1px solid #431421;
 }
 
@@ -367,12 +424,12 @@ footer{
   position:fixed;
   inset:0;
   z-index:9999;
-  background:#000000d9;
+  background:#000000e8;
   display:flex;
   justify-content:center;
   align-items:center;
   padding:20px;
-  backdrop-filter:blur(7px);
+  backdrop-filter:blur(9px);
 }
 
 .auth-modal.hidden,
@@ -387,7 +444,7 @@ footer{
   max-width:370px;
   padding:28px 22px;
   border:1px solid #ed2445;
-  border-radius:4px;
+  border-radius:2px;
   background:#140e11;
   box-shadow:0 0 35px #b0002050;
   text-align:center;
@@ -405,7 +462,7 @@ footer{
   margin:7px 0;
   padding:13px;
   border:1px solid #63303c;
-  border-radius:3px;
+  border-radius:2px;
   background:#090809;
   color:white;
   font:inherit;
@@ -414,7 +471,7 @@ footer{
 .auth-box button{
   cursor:pointer;
   border:1px solid #ed2445;
-  border-radius:3px;
+  border-radius:2px;
   padding:11px 15px;
   font:inherit;
 }
@@ -474,7 +531,8 @@ footer{
   .full{grid-column:auto}
   .hero{padding-top:14px}
   .heroSide{min-height:190px}
-  }
+}
+
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
